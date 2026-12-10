@@ -1,0 +1,239 @@
+[
+{
+  "model": "tickets.event",
+  "pk": 1,
+  "fields": {
+    "title": "Концерт",
+    "date": "2026-12-22T15:00:00Z",
+    "place": "На парке"
+  }
+},
+{
+  "model": "tickets.event",
+  "pk": 2,
+  "fields": {
+    "title": "Концерт группы Кино",
+    "date": "2026-12-18T19:00:00Z",
+    "place": "Дворец спорта"
+  }
+},
+{
+  "model": "tickets.event",
+  "pk": 3,
+  "fields": {
+    "title": "Театр: Ревизор",
+    "date": "2026-12-28T19:00:00Z",
+    "place": "Драматический театр"
+  }
+},
+{
+  "model": "tickets.event",
+  "pk": 4,
+  "fields": {
+    "title": "Выставка современного искусства",
+    "date": "2027-01-07T19:00:00Z",
+    "place": "Городская галерея"
+  }
+},
+{
+  "model": "tickets.event",
+  "pk": 5,
+  "fields": {
+    "title": "Кинопоказ под открытым небом",
+    "date": "2027-01-17T19:00:00Z",
+    "place": "Центральный парк"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 1,
+  "fields": {
+    "event": 1,
+    "status": "used",
+    "ticket_type": "qr",
+    "transaction_id": "9e9746d7-1d4f-4f58-a130-a3084c14a7d7",
+    "ticket_data": "AFISHA|TX=9e9746d7-1d4f-4f58-a130-a3084c14a7d7|EV=1|SIG=22d97257882d1b4f",
+    "created_at": "2026-12-08T11:03:09.271Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 2,
+  "fields": {
+    "event": 1,
+    "status": "paid",
+    "ticket_type": "electronic",
+    "transaction_id": "24c05051-942e-4036-a56b-cf278bbbf3f5",
+    "ticket_data": "https://afisha.local/ticket/24c05051-942e-4036-a56b-cf278bbbf3f5?sig=3b78a07762a837d4a9de9e827d007231007145706df8ae300eab7a343861df51",
+    "created_at": "2026-12-08T11:04:07.486Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 3,
+  "fields": {
+    "event": 1,
+    "status": "paid",
+    "ticket_type": "qr",
+    "transaction_id": "954813a5-c38f-4f8a-89a3-ca61b4653991",
+    "ticket_data": "AFISHA|TX=954813a5-c38f-4f8a-89a3-ca61b4653991|EV=1|SIG=5dab7038a05d11bd",
+    "created_at": "2026-12-08T11:04:29.647Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 4,
+  "fields": {
+    "event": 1,
+    "status": "paid",
+    "ticket_type": "paper",
+    "transaction_id": "253441bb-1e9e-4346-a7de-b7d6654727a3",
+    "ticket_data": "0025-2503-3527",
+    "created_at": "2026-12-08T11:04:39.161Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 5,
+  "fields": {
+    "event": 2,
+    "status": "paid",
+    "ticket_type": "electronic",
+    "transaction_id": "0172b22b-c6ff-459f-bd9b-08f690a0157e",
+    "ticket_data": "https://afisha.local/ticket/0172b22b-c6ff-459f-bd9b-08f690a0157e?sig=deee74ca9492595ee98e214695abe90ebbfec1db8292c3b16143b5709c9817d8",
+    "created_at": "2026-12-08T11:18:46.655Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 6,
+  "fields": {
+    "event": 2,
+    "status": "used",
+    "ticket_type": "qr",
+    "transaction_id": "9f7d9dc2-fd72-4528-9c32-e19e9b95a237",
+    "ticket_data": "AFISHA|TX=9f7d9dc2-fd72-4528-9c32-e19e9b95a237|EV=2|SIG=5712a2ecb40c414d",
+    "created_at": "2026-12-08T11:18:46.664Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 7,
+  "fields": {
+    "event": 2,
+    "status": "cancelled",
+    "ticket_type": "paper",
+    "transaction_id": "ab07eb8d-5184-4fac-a2da-a643c8cfb71c",
+    "ticket_data": "9903-7108-3982",
+    "created_at": "2026-12-08T11:18:46.749Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 8,
+  "fields": {
+    "event": 3,
+    "status": "paid",
+    "ticket_type": "electronic",
+    "transaction_id": "53d6e0ff-d242-4828-8e02-de88df7901c8",
+    "ticket_data": "https://afisha.local/ticket/53d6e0ff-d242-4828-8e02-de88df7901c8?sig=35e9b6ec04b8c5de6fde844c1242ee4f448af503df68a5e3a6302b4976b0c3a8",
+    "created_at": "2026-12-08T11:18:46.778Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 9,
+  "fields": {
+    "event": 3,
+    "status": "paid",
+    "ticket_type": "qr",
+    "transaction_id": "f8b0142b-ce4d-4060-a746-88b9b4b05fde",
+    "ticket_data": "AFISHA|TX=f8b0142b-ce4d-4060-a746-88b9b4b05fde|EV=3|SIG=db5cda8b8ce2eb24",
+    "created_at": "2026-12-08T11:18:46.795Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 10,
+  "fields": {
+    "event": 3,
+    "status": "paid",
+    "ticket_type": "paper",
+    "transaction_id": "a69a883b-5dd6-4163-a544-d34517ad2c07",
+    "ticket_data": "8060-3710-8712",
+    "created_at": "2026-12-08T11:18:46.844Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 11,
+  "fields": {
+    "event": 4,
+    "status": "paid",
+    "ticket_type": "electronic",
+    "transaction_id": "69426efc-2adf-48b2-bfd3-e8b052d7700a",
+    "ticket_data": "https://afisha.local/ticket/69426efc-2adf-48b2-bfd3-e8b052d7700a?sig=020a8d095ac532f4597d2b6583667e7cf56969cb36baebf6f66098946d75b026",
+    "created_at": "2026-12-08T11:18:46.857Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 12,
+  "fields": {
+    "event": 4,
+    "status": "paid",
+    "ticket_type": "qr",
+    "transaction_id": "9a282e25-8775-40c7-90d6-9b8e8c085deb",
+    "ticket_data": "AFISHA|TX=9a282e25-8775-40c7-90d6-9b8e8c085deb|EV=4|SIG=3a96abfd72050f47",
+    "created_at": "2026-12-08T11:18:46.889Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 13,
+  "fields": {
+    "event": 4,
+    "status": "paid",
+    "ticket_type": "paper",
+    "transaction_id": "24cbcb38-025c-4df8-8405-245819b657a2",
+    "ticket_data": "5804-2079-3889",
+    "created_at": "2026-12-08T11:18:46.918Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 14,
+  "fields": {
+    "event": 5,
+    "status": "paid",
+    "ticket_type": "electronic",
+    "transaction_id": "b9a36843-8ca4-4cca-8b4d-e3173b41be29",
+    "ticket_data": "https://afisha.local/ticket/b9a36843-8ca4-4cca-8b4d-e3173b41be29?sig=cd67acaaf7c5176e52a81c35b1576e55e8057a80c0dc876c94fe7d4fded62465",
+    "created_at": "2026-12-08T11:18:46.944Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 15,
+  "fields": {
+    "event": 5,
+    "status": "paid",
+    "ticket_type": "qr",
+    "transaction_id": "5066baf2-64e4-48d9-85d4-b6ec900bcf57",
+    "ticket_data": "AFISHA|TX=5066baf2-64e4-48d9-85d4-b6ec900bcf57|EV=5|SIG=7dc092629f35e725",
+    "created_at": "2026-12-08T11:18:46.967Z"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 16,
+  "fields": {
+    "event": 5,
+    "status": "paid",
+    "ticket_type": "paper",
+    "transaction_id": "8e908dbd-14e0-4ec0-8132-370287b1e211",
+    "ticket_data": "3921-8550-8311",
+    "created_at": "2026-12-08T11:18:46.981Z"
+  }
+}
+]
